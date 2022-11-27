@@ -59,14 +59,14 @@ NFS (Network File System, sistema de arquivos em rede) é um protocolo de sistem
 
 ### Instalando
 
-1. Digite o comando no seu terminal linux e aperte enter: 
+1. Digite o comando no seu terminal linux e aperte `Enter`: 
 ```
 sudo apt-get install nfs-kernel-server
 ```
 
 ![Captura de tela de 2022-11-25 18-20-02](https://user-images.githubusercontent.com/70353348/204152244-f05923c5-4ef0-40d8-affc-5e413770dfc1.png)
 
-2. digite 'S' e aperte enter novamente:
+2. digite `S` e aperte enter novamente:
  
 ![Captura de tela de 2022-11-25 18-08-13](https://user-images.githubusercontent.com/70353348/204156157-b9f49214-337d-4b8d-aeae-7f252f4d36d9.png)
 
@@ -104,7 +104,7 @@ sudo nano /etc/exports
 
 Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
 
-7. Seguindo, nessse momento vamos negar todas as permissões de host, para isso vamos entra no seguinte arquivo que pode ser acessado por esse comando:
+7. Seguindo, nessse momento vamos negar todas as permissões de host, para isso vamos entrar no seguinte arquivo que pode ser acessado por esse comando:
 ```
 sudo nano /etc/hosts.deny
 ```
@@ -121,7 +121,7 @@ rquotad: ALL
 
 Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
 
-9. Nessse momento vamos aprovar todas as permissões de host, para isso vamos entra no seguinte arquivo que pode ser acessado por esse comando:
+9. Nessse momento vamos aprovar todas as permissões de host, para isso vamos entrar no seguinte arquivo que pode ser acessado por esse comando:
 ```
 sudo nano /etc/hosts.allow
 ```
