@@ -48,6 +48,11 @@ Placa de vídeo: <br>
 Sistema operacioal: <br>
 </p>
 
+## O que é sistema NFS
+<p>
+NFS (Network File System, sistema de arquivos em rede) é um protocolo de sistema de arquivos distribuídos, que possibilita ao NAS compartilhar diretórios e arquivos em uma rede. O NFS concede acesso a nível de arquivo a usuários e programas.
+</p>
+
 # Instalando e configurando
 
 ## No servidor
