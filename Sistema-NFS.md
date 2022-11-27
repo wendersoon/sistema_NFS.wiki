@@ -88,7 +88,7 @@ sudo nano /etc/exports
 
 ![Captura de tela de 2022-11-25 18-24-53](https://user-images.githubusercontent.com/70353348/204157979-6271a2dd-195b-4b0b-98a0-7cd1b779299f.png)
 
-6. Agora nesse janela vamos adicionar as seguintes permissões de leitura, escrita e atualização automática, Para isso basta adicionar essa linha no arquivo dessa maneira:
+6. Agora nesse janela vamos adicionar as seguintes permissões de leitura, escrita e atualização automática no nosso diretório, Para isso basta adicionar essa linha no final do arquivo dessa maneira:
 ```
 /nomeDaPasta *(rw,sync,no_subtree_check,no_root_squash)
 ```
@@ -97,3 +97,46 @@ sudo nano /etc/exports
 ```
 ![Captura de tela de 2022-11-25 18-25-07](https://user-images.githubusercontent.com/70353348/204158296-a0d836b0-6dc8-431a-8863-83967e919575.png)
 
+Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
+
+7. Seguindo, nessse momento vamos negar todas as permissões de host, para isso vamos entra no seguinte arquivo que pode ser acessado por esse comando:
+```
+sudo nano /etc/hosts.deny
+```
+![Captura de tela de 2022-11-25 18-26-05](https://user-images.githubusercontent.com/70353348/204159880-4e70fa7e-9d12-4886-acf9-db23ae8a3389.png)
+
+8. Com o arquivo aberto você agora vai escrever as seguintes linhas no final do arquivo:
+```
+portmap: ALL
+lockd: ALL
+mountd: ALL
+rquotad: ALL
+```
+![Captura de tela de 2022-11-25 18-27-23](https://user-images.githubusercontent.com/70353348/204160013-87467cec-8a3b-4541-862c-f394fcf959b1.png)
+
+Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
+
+9. Nessse momento vamos aprovar todas as permissões de host, para isso vamos entra no seguinte arquivo que pode ser acessado por esse comando:
+```
+sudo nano /etc/hosts.allow
+```
+![Captura de tela de 2022-11-25 18-27-50](https://user-images.githubusercontent.com/70353348/204160203-4616b02c-d2f8-48ac-8a3e-5f263bb21198.png)
+
+10. Com o arquivo aberto você agora vai escrever as seguintes linhas no final do arquivo, nesse caso estamos permitindo apenas hosts da rede 192.168.0.0/24:
+```
+portmap: 192.168.0.0/24
+lockd: 192.168.0.0/24
+rquotad 192.168.0.0/24
+mountd: 192.168.0.0/24
+statd: 192.168.0.0/24
+```
+![Captura de tela de 2022-11-25 18-28-53](https://user-images.githubusercontent.com/70353348/204160320-9be84ca2-74fb-449c-93f5-a5754c463edd.png)
+
+Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
+
+11. E para finarlizarmos nossa configuração iremos reinicar nosso servidor, usando o seguinte comando:
+```
+sudo /etc/init.d/nfs-kernel-server restart
+```
+
+![Captura de tela de 2022-11-25 18-29-54](https://user-images.githubusercontent.com/70353348/204160381-40f45ec8-1554-4acb-9c8f-8e2bb5741571.png)
