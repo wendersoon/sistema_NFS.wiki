@@ -140,3 +140,12 @@ sudo /etc/init.d/nfs-kernel-server restart
 ```
 
 ![Captura de tela de 2022-11-25 18-29-54](https://user-images.githubusercontent.com/70353348/204160381-40f45ec8-1554-4acb-9c8f-8e2bb5741571.png)
+Após reiniciar aparecerá essa mensagem
+![Captura de tela de 2022-11-25 18-30-04](https://user-images.githubusercontent.com/70353348/204160549-68beaeb9-e380-4dd6-8ccc-faf786c62903.png)
+Desse forma é para está tudo pronto para uso
+
+# Na prática
+## Conectando 
+## Testes
+ 
+
