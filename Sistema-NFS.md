@@ -49,12 +49,18 @@ Sistema operacioal: <br>
 
 ## Servidor
 
-1. Digite o comando no seu terminal linux: 
+1. Digite o comando no seu terminal linux e aperte enter: 
 ```
 sudo apt-get install nfs-kernel-server
 ```
 
 ![Captura de tela de 2022-11-25 18-20-02](https://user-images.githubusercontent.com/70353348/204152244-f05923c5-4ef0-40d8-affc-5e413770dfc1.png)
+
+2. digite `S` e aperte enter novamente:
+ 
+![Captura de tela de 2022-11-25 18-23-02](https://user-images.githubusercontent.com/70353348/204153243-79c7889a-b2cf-47ff-a6c3-91047927969d.png)
+
+
 
 
 
