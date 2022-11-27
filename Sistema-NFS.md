@@ -34,7 +34,7 @@ Integrantes <br>
 
 ### Elvis
 <p>
-Processador: I5 9º gerção<br>
+Processador: I5 9º geração<br>
 Memória ram: 8Gb<br>
 Placa de vídeo: GTX 1650<br>
 Sistema operacioal: Linux popOS<br>
@@ -48,7 +48,7 @@ Placa de vídeo: <br>
 Sistema operacioal: <br>
 </p>
 
-# Instalando
+# Instalando e configurando
 
 ## Servidor
 
@@ -59,11 +59,39 @@ sudo apt-get install nfs-kernel-server
 
 ![Captura de tela de 2022-11-25 18-20-02](https://user-images.githubusercontent.com/70353348/204152244-f05923c5-4ef0-40d8-affc-5e413770dfc1.png)
 
-2. digite `S` e aperte enter novamente:
+2. digite 'S' e aperte enter novamente:
  
-![Captura de tela de 2022-11-25 18-23-02](https://user-images.githubusercontent.com/70353348/204153243-79c7889a-b2cf-47ff-a6c3-91047927969d.png)
+![Captura de tela de 2022-11-25 18-08-13](https://user-images.githubusercontent.com/70353348/204156157-b9f49214-337d-4b8d-aeae-7f252f4d36d9.png)
 
+3. Após finalizado vamos criar um diretório na pasta raiz do sistema operacional. Para chegarmos lá basta digitar o comando `cd ..` até chegar a pasta raiz, estando lá digitaremos esse comando para criar um novo diretório, no nosso caso o diretório se chamarar `fast`:
+```
+sudo mkdir /nomeDaPasta
+``` 
+```
+sudo mkdir /fast
+``` 
+![Captura de tela de 2022-11-25 18-24-09](https://user-images.githubusercontent.com/70353348/204157749-d4e5d326-e874-46b4-94b5-50745765ff52.png)
 
+4. Agora vamos listar, para vermos se a pasta foi criada, usando o comando `ls`:
 
+![Captura de tela de 2022-11-25 18-24-23](https://user-images.githubusercontent.com/70353348/204157772-d8ab8599-d9c5-4da9-adbb-882e6d17456a.png)
+Podemos ver que nosso diretório foi criado!
 
+5. Nosso próximo passo é entrar no arquivo de configuração de diretórios para adiciornarmos as permissões ao nosso diretório recém criado, Para isso usaremos o seguinte comando:
+```
+sudo nano /etc/exports 
+``` 
+
+![Captura de tela de 2022-11-25 18-24-53](https://user-images.githubusercontent.com/70353348/204157979-6271a2dd-195b-4b0b-98a0-7cd1b779299f.png)
+
+6. Agora nesse janela vamos adicionar as seguintes permissões:
+```
+/nomeDaPasta *(rw,sync,no_subtree_check,no_root_squash)
+```
+```
+/fast *(rw,sync,no_subtree_check,no_root_squash)
+```
+![Captura de tela de 2022-11-25 18-25-07](https://user-images.githubusercontent.com/70353348/204158296-a0d836b0-6dc8-431a-8863-83967e919575.png)
+
+dessa forma a pasta terá leitura, escrita e atualização automática.
 
