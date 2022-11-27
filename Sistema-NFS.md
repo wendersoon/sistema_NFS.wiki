@@ -50,7 +50,9 @@ Sistema operacioal: <br>
 
 # Instalando e configurando
 
-## Servidor
+## No servidor
+
+### Instalando
 
 1. Digite o comando no seu terminal linux e aperte enter: 
 ```
@@ -62,6 +64,8 @@ sudo apt-get install nfs-kernel-server
 2. digite 'S' e aperte enter novamente:
  
 ![Captura de tela de 2022-11-25 18-08-13](https://user-images.githubusercontent.com/70353348/204156157-b9f49214-337d-4b8d-aeae-7f252f4d36d9.png)
+
+### Configurando
 
 3. Após finalizado vamos criar um diretório na pasta raiz do sistema operacional. Para chegarmos lá basta digitar o comando `cd ..` até chegar a pasta raiz, estando lá digitaremos esse comando para criar um novo diretório, no nosso caso o diretório se chamarar `fast`:
 ```
@@ -84,7 +88,7 @@ sudo nano /etc/exports
 
 ![Captura de tela de 2022-11-25 18-24-53](https://user-images.githubusercontent.com/70353348/204157979-6271a2dd-195b-4b0b-98a0-7cd1b779299f.png)
 
-6. Agora nesse janela vamos adicionar as seguintes permissões:
+6. Agora nesse janela vamos adicionar as seguintes permissões de leitura, escrita e atualização automática, Para isso basta adicionar essa linha no arquivo dessa maneira:
 ```
 /nomeDaPasta *(rw,sync,no_subtree_check,no_root_squash)
 ```
@@ -92,6 +96,4 @@ sudo nano /etc/exports
 /fast *(rw,sync,no_subtree_check,no_root_squash)
 ```
 ![Captura de tela de 2022-11-25 18-25-07](https://user-images.githubusercontent.com/70353348/204158296-a0d836b0-6dc8-431a-8863-83967e919575.png)
-
-dessa forma a pasta terá leitura, escrita e atualização automática.
 
