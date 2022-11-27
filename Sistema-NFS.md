@@ -1,3 +1,6 @@
+
+![fundo tectec (1)](https://user-images.githubusercontent.com/70353348/204153968-c7aae01b-3e7d-4202-b8a1-88b8e021b9ca.gif)
+
 # Cabeçalho
 <p>
 <strong>
