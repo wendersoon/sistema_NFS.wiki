@@ -6,9 +6,11 @@ Alunos: Elvis Rodrigues Almeida, Wenderson Oliveira Melo<br>
 Matéria: Sistemas Operacionais
 </p>
 
-Introdução e motivação do projeto 
-Plano de projeto (tipo resumo)
-O que o sistema NFS
-Questões tecnicas dos PC e cabos
-Integrantes
-
+# plano
+<p>
+Introdução e motivação do projeto <br>
+Plano de projeto (tipo resumo) <br>
+O que o sistema NFS <br>
+Questões tecnicas dos PC e cabos <br>
+Integrantes <br>
+</p>
