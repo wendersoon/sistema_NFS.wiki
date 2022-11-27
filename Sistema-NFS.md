@@ -31,10 +31,10 @@ Integrantes <br>
 
 ### Elvis
 <p>
-Processador: <br>
-Memória ram: <br>
-Placa de vídeo: <br>
-Sistema operacioal: <br>
+Processador: I5 9º gerção<br>
+Memória ram: 8Gb<br>
+Placa de vídeo: GTX 1650<br>
+Sistema operacioal: Linux popOS<br>
 </p>
 
 ### Wenderson
