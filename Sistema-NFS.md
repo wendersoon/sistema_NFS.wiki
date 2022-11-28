@@ -35,17 +35,16 @@ Integrantes <br>
 ### Elvis
 <p>
 Processador: I5 9º geração<br>
-Memória ram: 8Gb<br>
+Memória ram: 8GB<br>
 Placa de vídeo: GTX 1650<br>
 Sistema operacioal: Linux popOS<br>
 </p>
 
 ### Wenderson
 <p>
-Processador: <br>
-Memória ram: <br>
-Placa de vídeo: <br>
-Sistema operacioal: <br>
+Processador: Intel i3-1005G1 CPU @ 1.20GHz × 4<br>
+Memória ram: 4GB<br>
+Sistema operacioal: Ubuntu 22.04.1 LTS<br>
 </p>
 
 ## O que é sistema NFS
