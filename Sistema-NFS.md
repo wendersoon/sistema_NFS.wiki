@@ -31,7 +31,7 @@ Integrantes <br>
 </p>
 
 ## Como será testado
-O computador que fará o papel de server será o computador do Elvis e o que ficara com o papel do cliente será o so Wenderson.<br>
+O computador que fará o papel de server será o computador do Elvis e o que ficara com o papel do cliente será o do Wenderson.<br>
 Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aproximadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB. 
 
 ## Especificações dos computadores usados
@@ -164,11 +164,12 @@ Dessa forma é para está tudo pronto para uso
 # Na prática
 ## Conectando 
 
-1. Para conectar com os outros computadores devemos configurar a placa de rede, para o IP da rede. No nosso caso escolhemos configurar os computadores na rede 192.168.0.0/24, assim o computador do Elvis que será o servidor ficou com o IP 192.168.0.1 e o computador do Wenderson que será o cliente ficou com o IP 192.168.0.2. Mas para setar o IP do computador faremos o seguinte primeiro digite esse código no seu terminal e aperte `Enter`:
+1. Para conectar com os outros computadores devemos configurar a placa de rede, para o IP da rede. No nosso caso escolhemos configurar os computadores na rede 192.168.0.0/24, assim o computador do Elvis que será o servidor ficou com o IP 192.168.0.1 e o computador do Wenderson que será o cliente ficou com o IP 192.168.0.2. Mas para setar o IP do computador faremos o seguinte, primeiro digite esse código no seu terminal e aperte `Enter`:
 
 ```
 ifconfig
 ```
+![Captura de tela de 2022-11-25 18-33-38](https://user-images.githubusercontent.com/70353348/204898688-6f411d4d-7e2c-496b-9785-b816c971b9bb.png)
 
 2. Veja que esse comando mostra muita muita informação mas para continuarmos usaremos por agora só o nome da placa de rede cabeada que nesse caso é `Nome da placa`. usaremos essa informação para o próximo comando, que é de fato para setar o IP, que é o seguinte:
 ```
