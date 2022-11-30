@@ -34,10 +34,11 @@ Integrantes <br>
 
 ### Elvis
 <p>
-Processador: I5 9º geração<br>
+Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8 <br>
 Memória ram: 8GB<br>
 Placa de vídeo: GTX 1650<br>
-Sistema operacioal: Linux popOS<br>
+Sistema operacioal: Linux Pop!_OS 22.04 LTS<br>
+Disco: SSD nvme m.2 512GB
 </p>
 
 ### Wenderson
