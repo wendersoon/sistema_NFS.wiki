@@ -1,31 +1,16 @@
 
 ![fundo tectec (1)](https://user-images.githubusercontent.com/70353348/204153968-c7aae01b-3e7d-4202-b8a1-88b8e021b9ca.gif)
 
-# Cabeçalho
-
-<strong>
-IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão<br> 
-Professor: Paulo Henrique Sousa Barbosa<br>
-Alunos: Elvis Rodrigues Almeida, Wenderson Oliveira Melo<br>
-Matéria: Sistemas Operacionais<br>
-Curso: Bacharelado Ciência da Computação<br>
-Período: 6º
-</strong>
-
-# Plano
-<p>
-Introdução e motivação do projeto <br>
-Plano de projeto (tipo resumo) <br>
-O que o sistema NFS <br>
-Questões tecnicas dos PC e cabos <br>
-Integrantes <br>
-</p>
 
 # Introdução
 
-## Motivação do projeto
+Essa wiki documenta todas as etapas de implementação de um sistema de arquivos NFS proposto pelo professor Paulo Henrique Barbosa na disciplina de Sistemas Operacionais do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto implementado pelos os discentes do 6º período [Elvis Rodrigues Almeida](https://github.com/Elvis-Almeida) e [Wenderson Oliveira Melo](https://github.com/dswendersonmelo).
 
-O projeto surgiu aparti da iniciativa do professor Paulo Henrique Sousa Barbosa, passando para nós esse trabalho. esse projeto é importante para entendermos sua funcionalidade e implementação.
+### Mas o que é um Sistema de Arquivos NFS?
+
+
+
+
 
 ## Como será testado
 O computador que fará o papel de server será o computador do Elvis e o que ficara com o papel do cliente será o do Wenderson.<br>
