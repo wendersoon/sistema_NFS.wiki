@@ -133,7 +133,7 @@ Após reiniciar aparecerá essa mensagem
 ![Captura de tela de 2022-11-25 18-30-04](https://user-images.githubusercontent.com/70353348/204160549-68beaeb9-e380-4dd6-8ccc-faf786c62903.png)
 Dessa forma é para está tudo pronto para uso
 
-## No cliente
+## No Cliente
 
 ### Instalação
 
@@ -161,13 +161,17 @@ Perceba que na imagem após o caminho da pasta que criei para ser montada há `n
 
 4. Antes de montar definitivamente o diretório `/fast`, configurei o IP da minha placa como `192.168.0.2` para ser da mesma classe de IP do servidor como mostra a imagem abaixo utilizando do comando `ifconfig`:
 
+![modificando a  rede 02](https://user-images.githubusercontent.com/104470835/204922618-9f291ab3-e04e-413b-a386-88f0a6c47f7c.jpg)
+
 5. Agora é montar o diretório com o seguinte comando:
+
+![mount](https://user-images.githubusercontent.com/104470835/204923362-d2546e8a-8d6d-4511-ab42-e822a6fe74bb.jpg)
 
 
 Pronto, finalmente temos a pasta montada e podemos iniciar os testes!!
 
 
-# Na prática
+# Na Prática
 ## Conectando 
 
 1. Para conectar com os outros computadores devemos configurar a placa de rede, para o IP da rede. No nosso caso escolhemos configurar os computadores na rede 192.168.0.0/24, assim o computador do Elvis que será o servidor ficou com o IP 192.168.0.1 e o computador do Wenderson que será o cliente ficou com o IP 192.168.0.2. Mas para setar o IP do computador faremos o seguinte, primeiro digite esse código no seu terminal e aperte `Enter`:
