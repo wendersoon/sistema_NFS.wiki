@@ -2,7 +2,7 @@
 ![fundo tectec (1)](https://user-images.githubusercontent.com/70353348/204153968-c7aae01b-3e7d-4202-b8a1-88b8e021b9ca.gif)
 
 # Cabeçalho
-<p>
+
 <strong>
 IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão<br> 
 Professor: Paulo Henrique Sousa Barbosa<br>
@@ -11,17 +11,8 @@ Matéria: Sistemas Operacionais<br>
 Curso: Bacharelado Ciência da Computação<br>
 Período: 6º
 </strong>
-</p>
 
-# Introdução
-
-## Motivação do projeto
-
-<p>
-O projeto surgiu aparti da iniciativa do professor Paulo Henrique Sousa Barbosa, passando para nós esse trabalho. esse projeto é importante para entendermos sua funcionalidade e implementação.
-</p>
-
-## Plano
+# Plano
 <p>
 Introdução e motivação do projeto <br>
 Plano de projeto (tipo resumo) <br>
@@ -30,6 +21,12 @@ Questões tecnicas dos PC e cabos <br>
 Integrantes <br>
 </p>
 
+# Introdução
+
+## Motivação do projeto
+
+O projeto surgiu aparti da iniciativa do professor Paulo Henrique Sousa Barbosa, passando para nós esse trabalho. esse projeto é importante para entendermos sua funcionalidade e implementação.
+
 ## Como será testado
 O computador que fará o papel de server será o computador do Elvis e o que ficara com o papel do cliente será o do Wenderson.<br>
 Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aproximadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB. 
@@ -37,28 +34,25 @@ Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade
 ## Especificações dos computadores usados
 
 ### Elvis
-<p>
+
 Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8 <br>
 Memória ram: 8GB<br>
 Placa de vídeo: GTX 1650<br>
 Sistema operacioal: Linux Pop!_OS 22.04 LTS<br>
 Disco: SSD nvme m.2 512GB<br>
 Placa de rede: Gigabit
-</p>
 
 ### Wenderson
-<p>
+
 Processador: Intel i3-1005G1 CPU @ 1.20GHz × 4<br>
 Memória ram: 4GB<br>
 Sistema operacioal: Ubuntu 22.04.1 LTS<br>
 Disco: 
 Placa de rede: Gigabit
-</p>
 
 ## O que é sistema NFS
-<p>
+
 NFS (Network File System, sistema de arquivos em rede) é um protocolo de sistema de arquivos distribuídos, que possibilita ao NAS compartilhar diretórios e arquivos em uma rede. O NFS concede acesso a nível de arquivo a usuários e programas.
-</p>
 
 # Instalando e configurando
 
