@@ -17,18 +17,18 @@ O NFS é útil para compartilhar diretórios de arquivos entre múltiplos usuár
 
 ### Elvis
 
-Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8 <br>
-Memória ram: 8GB<br>
-Placa de vídeo: GTX 1650<br>
-Sistema operacioal: Linux Pop!_OS 22.04 LTS<br>
-Disco: SSD NVMe m.2 512GB<br>
+Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8
+Memória ram: 8GB
+Placa de vídeo: GTX 1650
+Sistema operacioal: Linux Pop!_OS 22.04 LTS
+Disco: SSD NVMe m.2 512GB
 Placa de rede: Gigabit
 
 ### Wenderson
 
-Processador: Intel i3-1005G1 CPU @ 1.20GHz × 4<br>
-Memória ram: 4GB<br>
-Sistema operacioal: Ubuntu 22.04.1 LTS<br>
+Processador: Intel i3-1005G1 CPU @ 1.20GHz × 4
+Memória ram: 4GB
+Sistema operacioal: Ubuntu 22.04.1 LTS
 Disco: SSD NVMe 256GB
 Placa de rede: Gigabit
 
@@ -146,5 +146,7 @@ Pronto, finalmente temos a pasta montada e podemos iniciar os testes!!
 ## Como será testado?
 
 Testaremos nosso sistema NFS usando um cabo *cat5e*, serão transferidos arquivos de aproximadamente 15GB, 5GB, 1GB, 100MB, 50MB, 10MB e 1MB entre o cliente(Wenderson) e o servidor(Elvis). Mediremos o tempo decorrido com o seguinte comando `time rsync -avh --info=progress2 --stats pastaorigem pastadestino`.
+
+Abaixo os prints dos testes:
 
 
