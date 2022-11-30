@@ -30,6 +30,10 @@ Questões tecnicas dos PC e cabos <br>
 Integrantes <br>
 </p>
 
+## Como será testado
+
+Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aprosimadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB.
+
 ## Especificações dos computadores usados
 
 ### Elvis
@@ -38,7 +42,8 @@ Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8 <br>
 Memória ram: 8GB<br>
 Placa de vídeo: GTX 1650<br>
 Sistema operacioal: Linux Pop!_OS 22.04 LTS<br>
-Disco: SSD nvme m.2 512GB
+Disco: SSD nvme m.2 512GB<br>
+Placa de rede: Gigabit
 </p>
 
 ### Wenderson
@@ -46,6 +51,8 @@ Disco: SSD nvme m.2 512GB
 Processador: Intel i3-1005G1 CPU @ 1.20GHz × 4<br>
 Memória ram: 4GB<br>
 Sistema operacioal: Ubuntu 22.04.1 LTS<br>
+Disco: 
+Placa de rede: Gigabit
 </p>
 
 ## O que é sistema NFS
@@ -152,6 +159,21 @@ Dessa forma é para está tudo pronto para uso
 
 # Na prática
 ## Conectando 
+
+1. Para conectar com os outros computadores devemos configurar a placa de rede do para o IP da rede. No nosso caso escolhemos configurar os computadores na rede 192.168.0.0/24, assim o computador do Elvis que será o servidor ficou com o IP 192.168.0.1 e o computador do Wenderson que será o cliente ficou com o IP 192.168.0.2. Mas para setar o IP do computador usaremos o seguinte codigo:
+
+```
+ifconfig
+```
+
+2. Veja que esse comando mostra muita muita informação mas para continuarmos usaremos por agora só o nome da placa de rede cabeada que nesse caso é `Nome da placa`. usaremos essa informação para o próximo comando, que é de fato para setar o IP, que é o seguinte:
+```
+ifconfig eth0 192.168.0.1
+```
+
+
+
+
 ## Testes
  
 
