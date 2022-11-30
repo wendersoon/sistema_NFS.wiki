@@ -35,9 +35,6 @@ Sistema operacioal: Ubuntu 22.04.1 LTS<br>
 Disco: 
 Placa de rede: Gigabit
 
-## O que é sistema NFS
-
-NFS (Network File System, sistema de arquivos em rede) é um protocolo de sistema de arquivos distribuídos, que possibilita ao NAS compartilhar diretórios e arquivos em uma rede. O NFS concede acesso a nível de arquivo a usuários e programas.
 
 # Instalando e configurando
 
