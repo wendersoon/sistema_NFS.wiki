@@ -91,14 +91,18 @@ statd: 192.168.0.0/24
 ![204160320-9be84ca2-74fb-449c-93f5-a5754c463edd](https://user-images.githubusercontent.com/104470835/204929772-aba1b00f-0acb-41ba-a3d2-9dbe46f0b12e.jpg)
 
 
-6. E para finarlizarmos nossa configuração iremos reinicar nosso servidor, usando o seguinte comando `sudo /etc/init.d/nfs-kernel-server restart`:
+6. E antes de finalizarmos nossa configuração iremos reinicar nosso servidor, usando o seguinte comando `sudo /etc/init.d/nfs-kernel-server restart`:
 
 ![204160381-40f45ec8-1554-4acb-9c8f-8e2bb5741571](https://user-images.githubusercontent.com/104470835/204930346-0755bf95-1739-43f4-a64f-c98cef9bc20f.jpg)
 
 
-
 Após reiniciar aparecerá deve apareceer essa mensagem:
 ![204160549-68beaeb9-e380-4dd6-8ccc-faf786c62903](https://user-images.githubusercontent.com/104470835/204930573-646a736f-1a70-41c8-8864-c28679b7ff88.jpg)
+
+
+7. E como utilizaremos uma conexão via cabo, configurei com `ifconfig` a placa de rede com o `IP 192.168.0.1`:
+
+![Captura de tela de 2022-11-25 18-35-53](https://user-images.githubusercontent.com/104470835/204931554-9d306ac4-3dde-447c-a543-5c892d038811.jpg)
 
 Dessa forma, o servidor já está pronto para uso!!
 
@@ -140,24 +144,6 @@ Perceba que na imagem após o caminho da pasta que criei para ser montada há `n
 Pronto, finalmente temos a pasta montada e podemos iniciar os testes!!
 
 
-# Na Prática
-## Conectando 
-
-1. Para conectar com os outros computadores devemos configurar a placa de rede, para o IP da rede. No nosso caso escolhemos configurar os computadores na rede 192.168.0.0/24, assim o computador do Elvis que será o servidor ficou com o IP 192.168.0.1 e o computador do Wenderson que será o cliente ficou com o IP 192.168.0.2. Mas para setar o IP do computador faremos o seguinte, primeiro digite esse código no seu terminal e aperte `Enter`:
-
-```
-ifconfig
-```
-![Captura de tela de 2022-11-25 18-33-38](https://user-images.githubusercontent.com/70353348/204898688-6f411d4d-7e2c-496b-9785-b816c971b9bb.png)
-
-2. Veja que esse comando mostra muita muita informação mas para continuarmos usaremos por agora só o nome da placa de rede cabeada que nesse caso é `Nome da placa`. usaremos essa informação para o próximo comando, que é de fato para setar o IP, que é o seguinte:
-```
-ifconfig eth0 192.168.0.1
-```
-
-
-
-
-## Testes
+# Testes
  
 
