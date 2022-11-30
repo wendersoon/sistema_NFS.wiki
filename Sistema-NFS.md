@@ -32,7 +32,7 @@ Integrantes <br>
 
 ## Como será testado
 
-Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aprosimadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB.
+Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aproximadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB.
 
 ## Especificações dos computadores usados
 
