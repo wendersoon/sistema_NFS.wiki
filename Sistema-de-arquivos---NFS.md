@@ -8,11 +8,11 @@ Essa wiki documenta todas as etapas de implementação de um sistema de arquivos
 
 ### Mas o que é um Sistema de Arquivos NFS?
 
+NFS (Network File System, sistema de arquivos em rede) O NFS é sistema de arquivos distribuídos com um protocolo baseado em RPC, com um relacionamento cliente/servidor entre a máquina que possui um sistema de arquivo a ser distribuído e a máquina que aguarda o acesso a estes sistemas de arquivos, que possibilita ao NAS compartilhar diretórios e arquivos em uma rede. O NFS concede acesso a nível de arquivo a usuários e programas. 
 
+O NFS é útil para compartilhar diretórios de arquivos entre múltiplos usuários da mesma rede. Por exemplo: um grupo de usuários trabalhando no mesmo projeto podem ter acesso aos arquivos deste projeto usando um diretório compartilhado do sistema de arquivo NFS (comumente conhecido como partilha do NFS) montado no diretório /myproject. Para accessar os arquivos compartilhados, o usuário vai ao diretório /myproject. Não há senhas ou comandos especiais para lembrar. Os usuários trabalham como se o diretório estivesse em suas máquinas locais. 
 
-
-
-## Como será testado
+## Como será testado?
 O computador que fará o papel de server será o computador do Elvis e o que ficara com o papel do cliente será o do Wenderson.<br>
 Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aproximadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB. 
 
@@ -24,7 +24,7 @@ Processador: Intel® Core™ i5-9300H CPU @ 2.40GHz × 8 <br>
 Memória ram: 8GB<br>
 Placa de vídeo: GTX 1650<br>
 Sistema operacioal: Linux Pop!_OS 22.04 LTS<br>
-Disco: SSD nvme m.2 512GB<br>
+Disco: SSD NVMe m.2 512GB<br>
 Placa de rede: Gigabit
 
 ### Wenderson
@@ -32,15 +32,15 @@ Placa de rede: Gigabit
 Processador: Intel i3-1005G1 CPU @ 1.20GHz × 4<br>
 Memória ram: 4GB<br>
 Sistema operacioal: Ubuntu 22.04.1 LTS<br>
-Disco: 
+Disco: SSD NVMe 256GB
 Placa de rede: Gigabit
 
 
-# Instalando e configurando
+# Instalação e Configuração
 
-## No servidor
+## No Servidor
 
-### Instalando
+### Instalação
 
 1. Digite o comando no seu terminal linux e aperte `Enter`: 
 ```
@@ -53,7 +53,7 @@ sudo apt-get install nfs-kernel-server
  
 ![Captura de tela de 2022-11-25 18-08-13](https://user-images.githubusercontent.com/70353348/204156157-b9f49214-337d-4b8d-aeae-7f252f4d36d9.png)
 
-### Configurando
+### Configuração
 
 3. Após finalizado vamos criar um diretório na pasta raiz do sistema operacional. Para chegarmos lá basta digitar o comando `cd ..` até chegar a pasta raiz, estando lá digitaremos esse comando para criar um novo diretório, no nosso caso o diretório se chamarar `fast`:
 ```
@@ -135,7 +135,33 @@ Dessa forma é para está tudo pronto para uso
 
 ## No cliente
 
-### Parte do wenderson
+### Instalação
+
+1. Baixe e instale o cliente pelo seguinte comando:
+
+```sudo apt-get install nfs-common```
+
+### Configuração
+
+2. Agora crie um diretório que será montado para o acesso. No meu caso chamei-o de /fast (é interessante ser o mesmo nome usado no servidor para facilitar a nomeação e lembrança dos diretórios):
+
+
+O diretório foi criado como mostra o comando `ls`:
+
+
+3. Abra o arquivo `/etc/fstab` e adicione o link do servidor que no caso é o `IP 192.168.0.1` como mostra a imagem abaixo:
+
+
+
+Perceba que na imagem após o caminho da pasta que criei para ser montada há `nfs rw 0 0`. Os significados são os seguintes: `nfs` - Network System File, `rw` - sistema de arquivos para leitura e escrita, o primeiro `0`- Este campo define se o dump do utilitário de backup fará backup do sistema de arquivos. Se definido como o sistema de arquivos "0" ignorado, o sistema de arquivos "1" será copiado e o segundo `0` - o Fsck order informa ao fsck qual ordem verificar os sistemas de arquivos, se definido como "0" o sistema de arquivos será ignorado. Para saber mais veja [aqui](https://help.ubuntu.com/community/Fstab).
+
+4. Antes de montar definitivamente o diretório `/fast`, configurei o IP da minha placa como `192.168.0.2` para ser da mesma classe de IP do servidor como mostra a imagem abaixo utilizando do comando `ifconfig`:
+
+5. Agora é montar o diretório com o seguinte comando:
+
+
+Pronto, finalmente temos a pasta montada e podemos iniciar os testes!!
+
 
 # Na prática
 ## Conectando 
