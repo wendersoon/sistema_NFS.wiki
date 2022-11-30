@@ -42,32 +42,20 @@ Placa de rede: Gigabit
 
 ### Instalação
 
-1. Digite o comando no seu terminal linux e aperte `Enter`: 
-```
-sudo apt-get install nfs-kernel-server
-```
+1. Baixe e instale o servidor NFS pelo seguinte comando: 
 
-![Captura de tela de 2022-11-25 18-20-02](https://user-images.githubusercontent.com/70353348/204152244-f05923c5-4ef0-40d8-affc-5e413770dfc1.png)
+`sudo apt-get install nfs-kernel-server`
 
-2. digite `S` e aperte enter novamente:
- 
-![Captura de tela de 2022-11-25 18-08-13](https://user-images.githubusercontent.com/70353348/204156157-b9f49214-337d-4b8d-aeae-7f252f4d36d9.png)
+![Captura de tela de 2022-11-25 18-08-26](https://user-images.githubusercontent.com/104470835/204924876-fcd680b2-59bb-4678-b4a7-d1514c1411fe.jpg)
 
 ### Configuração
 
-3. Após finalizado vamos criar um diretório na pasta raiz do sistema operacional. Para chegarmos lá basta digitar o comando `cd ..` até chegar a pasta raiz, estando lá digitaremos esse comando para criar um novo diretório, no nosso caso o diretório se chamarar `fast`:
-```
-sudo mkdir /nomeDaPasta
-``` 
-```
-sudo mkdir /fast
-``` 
-![Captura de tela de 2022-11-25 18-24-09](https://user-images.githubusercontent.com/70353348/204157749-d4e5d326-e874-46b4-94b5-50745765ff52.png)
+2. Após a finalização da instalação, vamos criar um diretório na pasta raiz do sistema operacional. No nosso caso o diretório irá se chamar `/fast`. Podemos ver que nosso diretório foi criado com o comando ``ls:
 
-4. Agora vamos listar, para vermos se a pasta foi criada, usando o comando `ls`:
+![204157749-d4e5d326-e874-46b4-94b5-50745765ff52](https://user-images.githubusercontent.com/104470835/204926036-68d4b331-f7b1-4dd1-843d-00a055a61658.jpg)
 
-![Captura de tela de 2022-11-25 18-24-23](https://user-images.githubusercontent.com/70353348/204157772-d8ab8599-d9c5-4da9-adbb-882e6d17456a.png)
-Podemos ver que nosso diretório foi criado!
+![204157772-d8ab8599-d9c5-4da9-adbb-882e6d17456a](https://user-images.githubusercontent.com/104470835/204926156-820e60cc-fbe3-42b5-aecb-bce38ad3bfd4.jpg)
+
 
 5. Nosso próximo passo é entrar no arquivo de configuração de diretórios para adiciornarmos as permissões ao nosso diretório recém criado, Para isso usaremos o seguinte comando:
 ```
@@ -137,7 +125,7 @@ Dessa forma é para está tudo pronto para uso
 
 ### Instalação
 
-1. Baixe e instale o cliente pelo seguinte comando:
+1. Baixe e instale o cliente NFS pelo seguinte comando:
 
 `sudo apt-get install nfs-common`
 
