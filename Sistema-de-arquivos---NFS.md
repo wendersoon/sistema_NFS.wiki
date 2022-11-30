@@ -56,49 +56,29 @@ Placa de rede: Gigabit
 
 ![204157772-d8ab8599-d9c5-4da9-adbb-882e6d17456a](https://user-images.githubusercontent.com/104470835/204926156-820e60cc-fbe3-42b5-aecb-bce38ad3bfd4.jpg)
 
+3. Nosso próximo passo é abrir o arquivo `/etc/exports` com o comando `sudo nano /etc/exports` para podermos adicionar as permissões ao nosso diretório recém criado. Nessa janela vamos adicionar as seguintes permissões de `rw` -leitura e escrita, `sync`- atualização automática, `no_subtree_check` - não vericação de subárvore e `no_root_squash` - permite que root remotos possam ser capazes de mudar quaisquer arquivos no sistema de arquivos compartilhados:
 
-5. Nosso próximo passo é entrar no arquivo de configuração de diretórios para adiciornarmos as permissões ao nosso diretório recém criado, Para isso usaremos o seguinte comando:
-```
-sudo nano /etc/exports 
-``` 
+![204157979-6271a2dd-195b-4b0b-98a0-7cd1b779299f](https://user-images.githubusercontent.com/104470835/204927862-4cd883e1-ceda-450f-9368-5a584f46fc8b.jpg)
 
-![Captura de tela de 2022-11-25 18-24-53](https://user-images.githubusercontent.com/70353348/204157979-6271a2dd-195b-4b0b-98a0-7cd1b779299f.png)
+![204158296-a0d836b0-6dc8-431a-8863-83967e919575](https://user-images.githubusercontent.com/104470835/204927986-2a5d5de6-1f9c-421d-a910-b33089da8a02.jpg)
 
-6. Agora nesse janela vamos adicionar as seguintes permissões de leitura, escrita e atualização automática no nosso diretório, Para isso basta adicionar essa linha no final do arquivo dessa maneira:
-```
-/nomeDaPasta *(rw,sync,no_subtree_check,no_root_squash)
-```
-```
-/fast *(rw,sync,no_subtree_check,no_root_squash)
-```
-![Captura de tela de 2022-11-25 18-25-07](https://user-images.githubusercontent.com/70353348/204158296-a0d836b0-6dc8-431a-8863-83967e919575.png)
 
-Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
 
-7. Seguindo, nessse momento vamos negar todas as permissões de host, para isso vamos entrar no seguinte arquivo que pode ser acessado por esse comando:
-```
-sudo nano /etc/hosts.deny
-```
-![Captura de tela de 2022-11-25 18-26-05](https://user-images.githubusercontent.com/70353348/204159880-4e70fa7e-9d12-4886-acf9-db23ae8a3389.png)
+4. Agora vamos negar todas as permissões de host, para isso vamos abrir o arquivo `/etc/hosts.deny` com o seguinte comando `sudo nano /etc/hosts.deny` e iremos adicionar as seguintes linhas:
 
-8. Com o arquivo aberto você agora vai escrever as seguintes linhas no final do arquivo:
 ```
 portmap: ALL
 lockd: ALL
 mountd: ALL
 rquotad: ALL
 ```
-![Captura de tela de 2022-11-25 18-27-23](https://user-images.githubusercontent.com/70353348/204160013-87467cec-8a3b-4541-862c-f394fcf959b1.png)
+![204159880-4e70fa7e-9d12-4886-acf9-db23ae8a3389](https://user-images.githubusercontent.com/104470835/204929015-8fb93215-17c4-4e92-b6b8-b0add8ea8429.jpg)
 
-Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
+![204160013-87467cec-8a3b-4541-862c-f394fcf959b1](https://user-images.githubusercontent.com/104470835/204929110-4b6d3022-eb7b-4347-8a6b-5a250a09f17e.jpg)
 
-9. Nessse momento vamos aprovar todas as permissões de host, para isso vamos entrar no seguinte arquivo que pode ser acessado por esse comando:
-```
-sudo nano /etc/hosts.allow
-```
-![Captura de tela de 2022-11-25 18-27-50](https://user-images.githubusercontent.com/70353348/204160203-4616b02c-d2f8-48ac-8a3e-5f263bb21198.png)
 
-10. Com o arquivo aberto você agora vai escrever as seguintes linhas no final do arquivo, nesse caso estamos permitindo apenas hosts da rede 192.168.0.0/24:
+5. Nesse passo vamos aprovar todas as permissões de host, para isso precisamos abrir o arquivo `/etc/hosts.allow` com o comando `sudo nano /etc/hosts.allow` e com isso adicionar as seguintes permissões para hosts na rede `192.168.0.0`:
+
 ```
 portmap: 192.168.0.0/24
 lockd: 192.168.0.0/24
@@ -106,20 +86,21 @@ rquotad 192.168.0.0/24
 mountd: 192.168.0.0/24
 statd: 192.168.0.0/24
 ```
-![Captura de tela de 2022-11-25 18-28-53](https://user-images.githubusercontent.com/70353348/204160320-9be84ca2-74fb-449c-93f5-a5754c463edd.png)
+![204160203-4616b02c-d2f8-48ac-8a3e-5f263bb21198](https://user-images.githubusercontent.com/104470835/204929675-9d1aa3b2-a875-4ed6-8ef0-cbfaa682ac29.jpg)
 
-Após digitado aperte `ctrl+x` para finalizar, aperte `S` para salvar e depois `Enter` e `Enter` novamente para sair
+![204160320-9be84ca2-74fb-449c-93f5-a5754c463edd](https://user-images.githubusercontent.com/104470835/204929772-aba1b00f-0acb-41ba-a3d2-9dbe46f0b12e.jpg)
 
-11. E para finarlizarmos nossa configuração iremos reinicar nosso servidor, usando o seguinte comando:
-```
-sudo /etc/init.d/nfs-kernel-server restart
-```
 
-![Captura de tela de 2022-11-25 18-29-54](https://user-images.githubusercontent.com/70353348/204160381-40f45ec8-1554-4acb-9c8f-8e2bb5741571.png)
+6. E para finarlizarmos nossa configuração iremos reinicar nosso servidor, usando o seguinte comando `sudo /etc/init.d/nfs-kernel-server restart`:
 
-Após reiniciar aparecerá essa mensagem
-![Captura de tela de 2022-11-25 18-30-04](https://user-images.githubusercontent.com/70353348/204160549-68beaeb9-e380-4dd6-8ccc-faf786c62903.png)
-Dessa forma é para está tudo pronto para uso
+![204160381-40f45ec8-1554-4acb-9c8f-8e2bb5741571](https://user-images.githubusercontent.com/104470835/204930346-0755bf95-1739-43f4-a64f-c98cef9bc20f.jpg)
+
+
+
+Após reiniciar aparecerá deve apareceer essa mensagem:
+![204160549-68beaeb9-e380-4dd6-8ccc-faf786c62903](https://user-images.githubusercontent.com/104470835/204930573-646a736f-1a70-41c8-8864-c28679b7ff88.jpg)
+
+Dessa forma, o servidor já está pronto para uso!!
 
 ## No Cliente
 
