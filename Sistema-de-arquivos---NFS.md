@@ -12,9 +12,6 @@ NFS (Network File System, sistema de arquivos em rede) O NFS é sistema de arqui
 
 O NFS é útil para compartilhar diretórios de arquivos entre múltiplos usuários da mesma rede. Por exemplo: um grupo de usuários trabalhando no mesmo projeto podem ter acesso aos arquivos deste projeto usando um diretório compartilhado do sistema de arquivo NFS (comumente conhecido como partilha do NFS) montado no diretório /myproject. Para accessar os arquivos compartilhados, o usuário vai ao diretório /myproject. Não há senhas ou comandos especiais para lembrar. Os usuários trabalham como se o diretório estivesse em suas máquinas locais. 
 
-## Como será testado?
-O computador que fará o papel de server será o computador do Elvis e o que ficara com o papel do cliente será o do Wenderson.<br>
-Testaremos nosso sistema usando um cabo de internet cat5e que alcaça velocidade Gigabit, serão passados arquivos de aproximadamente 15GB 5GB 1GB 100MB 50MB 10MB e 1MB. 
 
 ## Especificações dos computadores usados
 
@@ -145,5 +142,9 @@ Pronto, finalmente temos a pasta montada e podemos iniciar os testes!!
 
 
 # Testes
- 
+
+## Como será testado?
+
+Testaremos nosso sistema NFS usando um cabo *cat5e*, serão transferidos arquivos de aproximadamente 15GB, 5GB, 1GB, 100MB, 50MB, 10MB e 1MB entre o cliente(Wenderson) e o servidor(Elvis). Mediremos o tempo decorrido com o seguinte comando `time rsync -avh --info=progress2 --stats pastaorigem pastadestino`.
+
 
