@@ -139,19 +139,23 @@ Dessa forma é para está tudo pronto para uso
 
 1. Baixe e instale o cliente pelo seguinte comando:
 
-```sudo apt-get install nfs-common```
+`sudo apt-get install nfs-common`
+
+![install-nfs1](https://user-images.githubusercontent.com/104470835/204919672-d7efce7b-6435-4146-a15d-036a2464ba13.png)
+![install-nfs2](https://user-images.githubusercontent.com/104470835/204919702-65e49d8b-c326-403e-ad9f-c06dab8af70c.png)
+
 
 ### Configuração
 
-2. Agora crie um diretório que será montado para o acesso. No meu caso chamei-o de /fast (é interessante ser o mesmo nome usado no servidor para facilitar a nomeação e lembrança dos diretórios):
+2. Agora crie um diretório que será montado para o acesso. No meu caso chamei-o de /fast (é interessante ser o mesmo nome usado no servidor para facilitar a nomeação e lembrança dos diretórios), o diretório foi criado como mostra o comando `ls`:
 
-
-O diretório foi criado como mostra o comando `ls`:
-
+![criaçãode dir](https://user-images.githubusercontent.com/104470835/204920722-fa22a1cd-a74e-417a-aa6e-56a8f568620b.jpg)
 
 3. Abra o arquivo `/etc/fstab` e adicione o link do servidor que no caso é o `IP 192.168.0.1` como mostra a imagem abaixo:
-
-
+ *  Abrir arquivo
+![comando_pasta](https://user-images.githubusercontent.com/104470835/204921181-e40b8302-ba32-4d41-bba5-e84c1b818382.jpg)
+ *  Adicionar link do servidor
+![link-servidor](https://user-images.githubusercontent.com/104470835/204921842-6c5fe6ba-8059-4f37-9efd-6d74d59bf1bd.jpg)
 
 Perceba que na imagem após o caminho da pasta que criei para ser montada há `nfs rw 0 0`. Os significados são os seguintes: `nfs` - Network System File, `rw` - sistema de arquivos para leitura e escrita, o primeiro `0`- Este campo define se o dump do utilitário de backup fará backup do sistema de arquivos. Se definido como o sistema de arquivos "0" ignorado, o sistema de arquivos "1" será copiado e o segundo `0` - o Fsck order informa ao fsck qual ordem verificar os sistemas de arquivos, se definido como "0" o sistema de arquivos será ignorado. Para saber mais veja [aqui](https://help.ubuntu.com/community/Fstab).
 
