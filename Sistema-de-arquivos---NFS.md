@@ -171,15 +171,15 @@ E utilizando o comando `sudo iptraf` no servidor podemos ver a taxa de transfer�
 # Conclusão
 A tabela seguinte mostra os resultados, de maneira resumida, que obtivemos:
 
-| Tamanho do Arquivo | Tempo de Transferência(segundos) | Taxa Média de Transferência(MB/s) |
+| Tamanho do Arquivo | Tempo de Transferência(em segundos) | Taxa Média de Transferência(em MB/s) |
 |--- |--- |--- |
-| 1MB | 00.12 | 39.93 |
-| 10MB| 00.23 | 75.49 |
-| 50MB| 00.81 | 89.27 |
-| 100MB| 01.18 | 89.48 |
-| 1GB| 13.66 | 131.56 |
-| 5GB| 47.90 | 110.31 |
-| 15GB| 145.72 | 110.06 |
+| 1MB | 00,12 | 39,93 |
+| 10MB| 00,23 | 75,49 |
+| 50MB| 00,81 | 89,27 |
+| 100MB| 01,18 | 89,48 |
+| 1GB| 13,66 | 131,56 |
+| 5GB| 47,90 | 110,31 |
+| 15GB| 145,72 | 110,06 |
 
 Concluímos que todo o nosso sistema NFS obteve uma ótima performance, grande parte por causa dos dispositivos usados e o cabo cat5e.
 
