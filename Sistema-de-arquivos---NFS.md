@@ -149,8 +149,24 @@ Testaremos nosso sistema NFS usando um cabo *cat5e*, serão transferidos arquivo
 
 Abaixo os prints dos testes:
 
-* 1MB:
-![teste1MB](https://user-images.githubusercontent.com/104470835/204932898-087049ff-c554-4143-9edb-4918fe7aa40e.png)
+* 1MB
+![teste1MB](https://user-images.githubusercontent.com/104470835/204933125-93bfe026-3618-4ed2-9d33-9c639dfa1286.jpg)
+* 10MB
+![teste10MB](https://user-images.githubusercontent.com/104470835/204933302-2c38b289-53b5-473c-add3-c2ad0f09fc2c.jpg)
+* 50MB
+![teste50MB](https://user-images.githubusercontent.com/104470835/204933471-7da6d0b6-f16d-46ab-a6b7-2d325d8925fb.jpg)
+* 100MB
+![teste100MB](https://user-images.githubusercontent.com/104470835/204933577-c02e43b4-ad74-4843-974f-56565abb8a84.jpg)
+* 1GB
+![teste1GB](https://user-images.githubusercontent.com/104470835/204933685-a5bf7649-93c8-4c51-989f-718f2765dd9d.jpg)
+* 5GB
+![teste5GB](https://user-images.githubusercontent.com/104470835/204933851-f145fe74-023f-42ff-9018-ec3d21c8eebd.jpg)
+* 15GB
+![teste15gb](https://user-images.githubusercontent.com/104470835/204933997-8f175ac5-886c-4354-9713-69269c295b49.jpg)
+
+E utilizando o comando `sudo iptraf` no servidor podemos ver a taxa de transferência em Mbps, mostrando que a transferência é em Gigabit:
+
+
 
 
 
