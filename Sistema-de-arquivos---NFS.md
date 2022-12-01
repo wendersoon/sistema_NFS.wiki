@@ -4,7 +4,7 @@
 
 # Introdução
 
-Essa wiki documenta todas as etapas de implementação de um sistema de arquivos NFS proposto pelo professor Paulo Henrique Barbosa na disciplina de Sistemas Operacionais do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto implementado pelos os discentes do 6º período [Elvis Rodrigues Almeida](https://github.com/Elvis-Almeida) e [Wenderson Oliveira Melo](https://github.com/dswendersonmelo).
+Essa wiki documenta todas as etapas de implementação de um sistema de arquivos NFS proposto pelo professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) na disciplina de Sistemas Operacionais do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA). Projeto implementado pelos os discentes do 6º período [Elvis Rodrigues Almeida](https://github.com/Elvis-Almeida) e [Wenderson Oliveira Melo](https://github.com/dswendersonmelo).
 
 ### Mas o que é um Sistema de Arquivos NFS?
 
@@ -169,6 +169,19 @@ E utilizando o comando `sudo iptraf` no servidor podemos ver a taxa de transfer�
 ![Captura de tela de 2022-11-29 14-11-36](https://user-images.githubusercontent.com/104470835/204934552-5f5cf5a8-2d28-4d33-aec8-08b355d08356.jpg)
 
 # Conclusão
+A tabela seguinte mostra os resultados, de maneira resumida, que obtivemos:
+
+| Tamanho do Arquivo | Tempo de Transferência(segundos) | Taxa Média de Transferência(MB/s) |
+|--- |--- |--- |
+| 1MB | 00.12 | 39.93 |
+| 10MB| 00.23 | 75.49 |
+| 50MB| 00.81 | 89.27 |
+| 100MB| 01.18 | 89.48 |
+| 1GB| 13.66 | 131.56 |
+| 5GB| 47.90 | 110.31 |
+| 15GB| 145.72 | 110.06 |
+
+Concluímos que todo o nosso sistema NFS obteve uma ótima performance, grande parte por causa dos dispositivos usados e o cabo cat5e.
 
 
 
