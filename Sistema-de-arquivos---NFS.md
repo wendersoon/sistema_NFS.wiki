@@ -166,6 +166,11 @@ Abaixo os prints dos testes:
 
 E utilizando o comando `sudo iptraf` no servidor podemos ver a taxa de transferência em Mbps, mostrando que a transferência é em Gigabit:
 
+![Captura de tela de 2022-11-29 14-11-36](https://user-images.githubusercontent.com/104470835/204934552-5f5cf5a8-2d28-4d33-aec8-08b355d08356.jpg)
+
+# Conclusão
+
+
 
 
 
